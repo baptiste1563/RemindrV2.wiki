@@ -1,8 +1,8 @@
 1.  ## Technologies utilisée
-* **NextJS** : Nous avons  choisi le Framework NextJS car c'est la technologie que Baptiste connaissait le mieux et aussi parce que NextJS est une technologie montante
-* **React** : React étant ajouté automatiquement avec Next, nous l'avons utilisé pour le Front.
-* **Prisma** : Nous l'avons utilisé pour la gestion de la base de donnée car Prisma gères automatiquement les liaisons entre les tables.
-* **Next-Auth** : Nous l'avons utilisé pour la connexion au site avec GitHub.
+* **NextJS** : Nous avons choisi le Framework NextJS car c'est la technologie que Baptiste connaissait le mieux et aussi parce que NextJS est une technologie montante
+* **React** : Nous avons utilisé React pour le Front. Nous l'avons choisi car elle est ajoutée automatiquement avec NextJS et c'est le Framework de front le plus utilisé.
+* **Prisma** : Nous l'avons utilisé pour la gestion de la base de donnée car Prisma gères automatiquement les liaisons entre les tables. De plus, nous l'avons choisi car c'est un ORM qui fonction très bien avec la solution Next-Auth.
+* **Next-Auth** : Nous l'avons utilisé pour la connexion au site avec GitHub. Nous l'avons choisi car c'était une solution facile à mettre en place.
 2. ## Structure du projet
 * ### **Le Front**
   * **index.jsx** : Cette page contient la page de connexion si on n'est pas connecté, ou alors le tableau de bord avec la création de groupe, la liste des rappels qui arrivent a échéance dans 5 jours, et la liste des groupes auxquels on appartient.
