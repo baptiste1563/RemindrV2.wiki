@@ -6,5 +6,5 @@
 * **Next-Auth** : Nous l'avons utilisé pour la connexion au site avec GitHub.
 2. ## Structure du projet
 * **Les pages de front**
-  * index.jsx
+  * index.jsx : cette page contient la page de connexion si on n'est pas connecté, ou alors le tableau de bord avec la création de groupe, la liste des rappels qui arrivent a échéance dans 5 jours, et la liste des groupes auxquels on appartient.
 3. ## Détails mise en œuvre
