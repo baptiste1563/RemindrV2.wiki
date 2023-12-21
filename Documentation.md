@@ -4,11 +4,11 @@
 * **Prisma** : Nous l'avons utilisé pour la gestion de la base de donnée car Prisma gères automatiquement les liaisons entre les tables.
 * **Next-Auth** : Nous l'avons utilisé pour la connexion au site avec GitHub.
 2. ## Structure du projet
-* **Le Front**
+* ### **Le Front**
   * **index.jsx** : Cette page contient la page de connexion si on n'est pas connecté, ou alors le tableau de bord avec la création de groupe, la liste des rappels qui arrivent a échéance dans 5 jours, et la liste des groupes auxquels on appartient.
   * **group/[id].jsx** : Cette page affiche les information du groupe avec le nom, la description, les membres, les rappels et 2 formulaire pour ajouter des rappels ou des membres.
   * **remind/[id].jsx** : Cette page affiche les informations d'un rappel. On peut ainsi le modifié ou le supprimer.
-* **Le Back**
+* ### **Le Back**
   * **add_group.js** : Cette page est appelé quand on rempli le formulaire dans le tableau de bord pour la création d'un groupe. Elle va ajouter un groupe à la base de donnée seulement si il n'existe pas de groupe ayant le même nom. Puis on va ajouter l'utilisateur connecté au groupe.
   * **add_user.js** : Cette page est appelé quand on rempli le formulaire dans la page d'un groupe pour l'ajout d'un utilisateur. Elle va donc ajouter l'utilisateur dont le mail est écrit dans le formulaire et vérifier s'il existe bien dans la base de donnée.
   * **add_remind.js** : Cette page est appelé quand on rempli le formulaire dans la page d'un groupe pour la création d'un rappel. Elle va ajouter un rappel dans la base de donnée.
