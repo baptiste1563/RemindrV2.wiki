@@ -6,5 +6,5 @@
 * **Next-Auth** : Nous l'avons utilisé pour la connexion au site avec GitHub.
 2. ## Structure du projet
 * **Les pages de front**
-* * index.jsx
+  * index.jsx
 3. ## Détails mise en œuvre
